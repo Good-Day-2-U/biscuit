@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+}
+
+#app {
+  margin: 0;
+}
+
+#gameCanvas {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  /* height: 360px;
+  width: 640px; */
+  margin: 20px auto;
+}
